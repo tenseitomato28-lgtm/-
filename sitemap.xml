@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
+    <loc>https://murinaku-blog.pages.dev/posts/kagamimochi-chiisai-yatsu.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://murinaku-blog.pages.dev/posts/yuzu-ikko-touji.html</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
