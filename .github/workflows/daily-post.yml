@@ -1,9 +1,10 @@
 name: daily-post
 
 on:
-  schedule:
-    # 18:02 JST = 09:02 UTC（毎日）
-    - cron: "2 9 * * *"
+  # 2027-01-03 持ち主の指示で毎日の公開を止めた（再開するときは次の3行の # を外す）
+  # schedule:
+  #   18:02 JST = 09:02 UTC（毎日）
+  #   - cron: "2 9 * * *"
   workflow_dispatch: {}
 
 permissions:
